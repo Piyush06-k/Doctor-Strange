@@ -81,8 +81,12 @@ Make a fist to release:
 | Animation | RequestAnimationFrame |
 
 
-## Credits
+## Credit
 
 Inspired by Marvel's Doctor Strange universe.
 
-"We never lose our demons. We only learn to live above them." - Doctor Strange
+### "We never lose our demons. We only learn to live above them." - Doctor Strange
+
+
+
+# If you love this project, make sure you give it a star!
